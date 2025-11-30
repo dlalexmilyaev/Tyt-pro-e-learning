@@ -1,0 +1,5 @@
+{
+  "name": "MindMap Builder",
+  "description": "A local-first mind map constructor with single-file HTML export capabilities.",
+  "requestFramePermissions": []
+}
